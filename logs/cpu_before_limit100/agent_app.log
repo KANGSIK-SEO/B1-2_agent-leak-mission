@@ -1,0 +1,30 @@
+2026-06-01 09:17:48,778 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-06-01 09:17:48,779 [INFO] Agent listening at port 15034
+2026-06-01 09:17:50,785 [INFO] [CpuWorker] Started. Maximum CPU Limit: 100%
+2026-06-01 09:17:50,786 [INFO] [CpuWorker] Current Load: 5.00%
+2026-06-01 09:17:53,905 [INFO] [CpuWorker] Current Load: 11.83%
+2026-06-01 09:17:57,025 [INFO] [CpuWorker] Current Load: 18.09%
+2026-06-01 09:18:00,134 [INFO] [CpuWorker] Current Load: 24.86%
+2026-06-01 09:18:03,255 [INFO] [CpuWorker] Current Load: 25.31%
+2026-06-01 09:18:06,375 [INFO] [CpuWorker] Current Load: 31.22%
+2026-06-01 09:18:09,496 [INFO] [CpuWorker] Current Load: 37.82%
+2026-06-01 09:18:12,616 [INFO] [CpuWorker] Current Load: 43.45%
+2026-06-01 09:18:15,737 [INFO] [CpuWorker] Current Load: 48.14%
+2026-06-01 09:18:18,857 [INFO] [CpuWorker] Current Load: 55.93%
+2026-06-01 09:18:18,959 [CRITICAL] [CpuWorker] CPU Threshold Violated! (55.93%).
+2026-06-01 09:19:02,132 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-06-01 09:19:02,132 [INFO] Agent listening at port 15034
+2026-06-01 09:19:04,135 [INFO] [CpuWorker] Started. Maximum CPU Limit: 100%
+2026-06-01 09:19:04,136 [INFO] [CpuWorker] Current Load: 5.00%
+2026-06-01 09:19:07,255 [INFO] [CpuWorker] Current Load: 7.29%
+2026-06-01 09:19:10,375 [INFO] [CpuWorker] Current Load: 13.69%
+2026-06-01 09:19:13,495 [INFO] [CpuWorker] Current Load: 14.75%
+2026-06-01 09:19:16,612 [INFO] [CpuWorker] Current Load: 19.87%
+2026-06-01 09:19:19,731 [INFO] [CpuWorker] Current Load: 26.36%
+2026-06-01 09:19:22,850 [INFO] [CpuWorker] Current Load: 27.22%
+2026-06-01 09:19:25,966 [INFO] [CpuWorker] Current Load: 27.31%
+2026-06-01 09:19:29,086 [INFO] [CpuWorker] Current Load: 31.60%
+2026-06-01 09:19:32,205 [INFO] [CpuWorker] Current Load: 36.91%
+2026-06-01 09:19:35,325 [INFO] [CpuWorker] Current Load: 46.57%
+2026-06-01 09:19:38,437 [INFO] [CpuWorker] Current Load: 50.86%
+2026-06-01 09:19:38,539 [CRITICAL] [CpuWorker] CPU Threshold Violated! (50.85999999999999%).

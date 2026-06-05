@@ -1,0 +1,33 @@
+2026-06-01 09:11:45,193 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-06-01 09:11:45,193 [INFO] Agent listening at port 15034
+2026-06-01 09:11:47,201 [INFO] [MemoryWorker] Current Heap: 25MB
+2026-06-01 09:11:50,221 [INFO] [MemoryWorker] Current Heap: 50MB
+2026-06-01 09:11:53,231 [INFO] [MemoryWorker] Current Heap: 75MB
+2026-06-01 09:11:56,248 [INFO] [MemoryWorker] Current Heap: 100MB
+2026-06-01 09:11:59,272 [INFO] [MemoryWorker] Current Heap: 125MB
+2026-06-01 09:12:02,277 [INFO] [MemoryWorker] Current Heap: 150MB
+2026-06-01 09:12:05,300 [INFO] [MemoryWorker] Current Heap: 175MB
+2026-06-01 09:12:05,301 [CRITICAL] [MemoryGuard] Memory limit exceeded (175MB >= 160MB) / (Recommend Over 256MB)
+2026-06-01 09:12:05,302 [CRITICAL] [MemoryGuard] Self-terminating process 19 to prevent system instability.
+2026-06-01 09:12:58,602 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-06-01 09:12:58,602 [INFO] Agent listening at port 15034
+2026-06-01 09:13:00,617 [INFO] [MemoryWorker] Current Heap: 25MB
+2026-06-01 09:13:03,637 [INFO] [MemoryWorker] Current Heap: 50MB
+2026-06-01 09:13:06,658 [INFO] [MemoryWorker] Current Heap: 75MB
+2026-06-01 09:13:09,677 [INFO] [MemoryWorker] Current Heap: 100MB
+2026-06-01 09:13:12,686 [INFO] [MemoryWorker] Current Heap: 125MB
+2026-06-01 09:13:15,705 [INFO] [MemoryWorker] Current Heap: 150MB
+2026-06-01 09:13:18,719 [INFO] [MemoryWorker] Current Heap: 175MB
+2026-06-01 09:13:18,720 [CRITICAL] [MemoryGuard] Memory limit exceeded (175MB >= 160MB) / (Recommend Over 256MB)
+2026-06-01 09:13:18,720 [CRITICAL] [MemoryGuard] Self-terminating process 21 to prevent system instability.
+2026-06-01 09:15:12,276 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-06-01 09:15:12,277 [INFO] Agent listening at port 15034
+2026-06-01 09:15:14,290 [INFO] [MemoryWorker] Current Heap: 25MB
+2026-06-01 09:15:17,310 [INFO] [MemoryWorker] Current Heap: 50MB
+2026-06-01 09:15:20,316 [INFO] [MemoryWorker] Current Heap: 75MB
+2026-06-01 09:15:23,336 [INFO] [MemoryWorker] Current Heap: 100MB
+2026-06-01 09:15:26,342 [INFO] [MemoryWorker] Current Heap: 125MB
+2026-06-01 09:15:29,351 [INFO] [MemoryWorker] Current Heap: 150MB
+2026-06-01 09:15:32,360 [INFO] [MemoryWorker] Current Heap: 175MB
+2026-06-01 09:15:32,361 [CRITICAL] [MemoryGuard] Memory limit exceeded (175MB >= 160MB) / (Recommend Over 256MB)
+2026-06-01 09:15:32,361 [CRITICAL] [MemoryGuard] Self-terminating process 21 to prevent system instability.
