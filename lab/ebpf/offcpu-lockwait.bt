@@ -1,0 +1,27 @@
+#!/usr/bin/env bpftrace
+
+/*
+Optional prototype.
+Run on Linux with bpftrace installed:
+  sudo bpftrace ebpf/offcpu-lockwait.bt
+
+Purpose:
+  Show long off-CPU waits, which can support a deadlock/lock-wait diagnosis.
+*/
+
+tracepoint:sched:sched_switch
+/comm == "agent-leak-app"/
+{
+  @offcpu[tid] = nsecs;
+}
+
+tracepoint:sched:sched_switch
+/args->next_comm == "agent-leak-app" && @offcpu[args->next_pid]/
+{
+  $delta_ms = (nsecs - @offcpu[args->next_pid]) / 1000000;
+  if ($delta_ms > 1000) {
+    printf("%s tid=%d offcpu_ms=%d\n", strftime("%H:%M:%S", nsecs), args->next_pid, $delta_ms);
+  }
+  delete(@offcpu[args->next_pid]);
+}
+

@@ -1,0 +1,24 @@
+#!/usr/bin/env bpftrace
+
+/*
+Optional prototype.
+Run on Linux with bpftrace installed:
+  sudo bpftrace ebpf/cpu-watch.bt
+
+Purpose:
+  Count scheduler selections for agent-leak-app threads.
+*/
+
+tracepoint:sched:sched_switch
+/args->next_comm == "agent-leak-app"/
+{
+  @runs[args->next_pid] = count();
+}
+
+interval:s:5
+{
+  time();
+  print(@runs);
+  clear(@runs);
+}
+
